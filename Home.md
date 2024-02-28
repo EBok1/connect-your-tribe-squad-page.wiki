@@ -16,3 +16,6 @@ Welcome to the connect-your-tribe-squad-page wiki!
 - [ ] Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 - [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
 
+***
+
+### Wat is Node, Express en Ejs? 
